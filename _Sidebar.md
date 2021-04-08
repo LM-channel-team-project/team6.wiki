@@ -1,6 +1,8 @@
 ## 📌 Project
 
 ## 🤝 Rules
+- [Commit]()
+- [Branch]()
 
 ## 🛠 Settings
 
