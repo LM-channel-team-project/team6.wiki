@@ -1,1 +1,1 @@
-Welcome to the team_6 wiki!
+TEAM 6 WIKI
