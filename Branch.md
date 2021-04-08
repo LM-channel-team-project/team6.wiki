@@ -1,4 +1,4 @@
 #### ✔️ Branch Rules
-- `master` : 제품 출시
+- `main` : 배포 브랜치
 - `develop` : 메인 개발
 - `feature/` : 기능 개발
