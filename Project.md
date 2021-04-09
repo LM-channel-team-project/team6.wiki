@@ -1,4 +1,4 @@
-### Front End
+### FrontEnd
 
 #### ✔️ .eslintrc.js
 ```
@@ -63,5 +63,55 @@ module.exports = {
   "include": [
     "src"
   ]
+}
+```
+
+### BackEnd
+
+#### ✔️ ormconfig.json
+```
+{
+   "type": "mysql",
+   "host": "localhost",
+   "port": 3306,
+   "username": "test",
+   "password": "test",
+   "database": "test",
+   "synchronize": true,
+   "logging": false,
+   "entities": [
+      "src/entity/**/*.ts"
+   ],
+   "migrations": [
+      "src/migration/**/*.ts"
+   ],
+   "subscribers": [
+      "src/subscriber/**/*.ts"
+   ],
+   "cli": {
+      "entitiesDir": "src/entity",
+      "migrationsDir": "src/migration",
+      "subscribersDir": "src/subscriber"
+   }
+}
+```
+
+#### ✔️ tsconfig.json
+```
+{
+   "extends": "../tsconfig.json",
+   "compilerOptions": {
+      "lib": [
+         "es5",
+         "es6"
+       ],
+       "baseUrl": "./",
+       "outDir": "./build",
+       "emitDecoratorMetadata": true,
+       "experimentalDecorators": true,
+       "strictPropertyInitialization": false
+   },
+   "exclude": ["node_modules"],
+   "include": ["./src/**/*"]
 }
 ```
