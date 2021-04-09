@@ -1,3 +1,24 @@
+### Common
+#### ✔️ tsconfig.json
+```
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "commonjs",
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "noEmit": true,
+    "sourceMap": true
+  }
+}
+```
+
 ### FrontEnd
 
 #### ✔️ .eslintrc.js
