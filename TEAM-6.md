@@ -9,4 +9,4 @@
 
 ### 🧑🏻‍💻 TECH STACK
 
-<img width="903" alt="team6-tech-stack" src="https://user-images.githubusercontent.com/76833697/114127639-92320480-9935-11eb-9221-e9670af1ffa2.png">
+<img width="700" alt="team6-tech-stack" src="https://user-images.githubusercontent.com/76833697/114127639-92320480-9935-11eb-9221-e9670af1ffa2.png">
