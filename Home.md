@@ -10,27 +10,3 @@
 ### 🧑🏻‍💻 TECH STACK
 
 <img width="710" alt="team6-stack" src="https://user-images.githubusercontent.com/76833697/114144805-ab947a00-9950-11eb-9e99-41146771f3f1.png">
-
-<br>
-
-### ⚡️ Quick Start
-
-#### 1. Common
-```
-$ git clone https://github.com/LM-channel-team-project/team6.git
-$ cd team6
-```
-
-#### 2. Client
-```
-$ cd client
-$ yarn install
-$ yarn start
-```
-
-#### 3. Server
-```
-$ cd server
-$ yarn install
-$ yarn start
-```
