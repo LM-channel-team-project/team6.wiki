@@ -5,6 +5,7 @@
 - [Branch](https://github.com/LM-channel-team-project/team_6/wiki/Branch)
 
 ## 🛠 Settings
+- [Project]()
 
 ## 📚 Studies
 
