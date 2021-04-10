@@ -1,4 +1,5 @@
 ## 📌 Project
+- [UI/UX](https://www.figma.com/file/kWTftt92RmQaIPcZf5Kw56/LCTP-TEAM-6?node-id=0%3A1)
 
 ## 🤝 Rules
 - [Commit](https://github.com/LM-channel-team-project/team_6/wiki/Commit)
