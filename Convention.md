@@ -20,7 +20,7 @@ function Listing({ hello }) {
 
 ### ✔️ 디렉토리 구조
 
-#### 전체 디렉토리 구조
+#### 전체 디렉토리
 ```
 src/
   api (fetch)
