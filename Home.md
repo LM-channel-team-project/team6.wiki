@@ -2,7 +2,7 @@
 
 |[BE] 박성우|[FE] 임현우|[FE] 장승원|[FE] 전애지|
 |:----:|:-----:|:----:|:----:|
-|<img src="https://avatars.githubusercontent.com/u/38010141?v=4" alt="avatar" height="130px" width="130px" /> | <img src="https://avatars.githubusercontent.com/u/76833697?v=4" alt="avatar" height="150px" width="150px" /> | <img src="https://avatars.githubusercontent.com/u/60678333?v=4" alt="avatar" height="150px" width="150px" /> | <img src="https://avatars.githubusercontent.com/u/59640337?v=4" alt="avatar" height="150px" width="150px" />|
+|<img src="https://avatars.githubusercontent.com/u/38010141?v=4" alt="avatar" height="100px" width="100px" /> | <img src="https://avatars.githubusercontent.com/u/76833697?v=4" alt="avatar" height="150px" width="150px" /> | <img src="https://avatars.githubusercontent.com/u/60678333?v=4" alt="avatar" height="150px" width="150px" /> | <img src="https://avatars.githubusercontent.com/u/59640337?v=4" alt="avatar" height="150px" width="150px" />|
 |[seu0313](https://github.com/seu0313)|[hyunwoome](https://github.com/hyunwoome)|[vsakurav1](https://github.com/vsakurav1)|[AEJIJEON](https://github.com/AEJIJEON)|
 
 <br>
