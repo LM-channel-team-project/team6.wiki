@@ -3,6 +3,7 @@
 
 ## 🤝 Rules
 - [Commit](https://github.com/LM-channel-team-project/team_6/wiki/Commit)
+- [Convention]()
 - [Branch](https://github.com/LM-channel-team-project/team_6/wiki/Branch)
 - [Issue](https://github.com/LM-channel-team-project/team6/wiki/Issue)
 
