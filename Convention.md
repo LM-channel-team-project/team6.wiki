@@ -18,8 +18,9 @@ function Listing({ hello }) {
 - 디렉토리 명은 항상 파스칼 케이스를 사용한다. (`ReservationCard.tsx`)
 - 디렉토리 명과 컴포넌트의 이름을 일치시킨다.
 
-#### 디렉토리 구조
+### ✔️ 디렉토리 구조
 
+#### 전체 디렉토리 구조
 ```
 src/
   api (fetch)
@@ -33,3 +34,52 @@ src/
   store (리덕스 store)
   [slices (createSlice for redux toolkit)]
 ```
+
+#### components
+```
+src/
+  components/
+        Button/
+          index.tsx (component)
+          style.ts (styled-components)
+        Card/
+          index.tsx
+          style.ts
+```
+- 재사용이 수월하게 가장 작은 단위의 엘리먼트만 정의한다.
+- 각 요소의 세부적인 스타일을 정의한다.
+  - ex: 버튼크기, 버튼색상 등
+
+#### layout
+```
+src/
+  layout/
+      Header/
+        index.tsx
+        styled.ts
+      Footer/
+        index.tsx
+        styled.ts
+```
+
+- 컴포넌트들이 모여 하나의 섹션을 이룬다. 
+- 개인적인 생각으론 레이아웃 단계는 재사용이 쉽지 않아 이부분에서 state, props를 사용하면 어떨까 한다.
+- 섹션 단위의 스타일을 정의한다.
+  - ex: 헤더, 푸터, 글 작성 폼 등
+
+#### pages
+
+```
+src/
+  pages/
+      Home/
+        index.tsx
+        styled.ts
+      About/
+        index.tsx
+        styled.ts
+```
+
+- 레이아웃들이 모여 하나의 페이지를 이룬다.
+- 페이지 단위의 스타일을 정의한다.
+  - ex: 배경색, 크기 등
