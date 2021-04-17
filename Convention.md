@@ -32,7 +32,7 @@ src/
   hooks (비즈니스 로직을 위한 커스텀 훅들(dispatch to redux, get data))
   models (타입스크립트 인터페이스)
   store (리덕스 store)
-  [slices (createSlice for redux toolkit)]
+  slices (createSlice for redux toolkit)
 ```
 
 #### components
