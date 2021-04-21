@@ -1,6 +1,6 @@
-### ✔️ Basic
+#### ✔️ Basic
 
-#### 기본 룰
+##### 기본 룰
 
 - `airbnb style guide (eslint)`를 따르며, 개발하면서 필요한 옵션만 따른다.
 - 파일 하나당 하나의 컴포넌트만 정의한다.
@@ -12,7 +12,7 @@ function Listing({ hello }) {
 }
 ```
 
-#### 네이밍
+##### 네이밍
 
 - 컴포넌트의 확장자는 항상 `.tsx`를 사용한다.
 - `jsx`를 사용하지 않는 파일의 확장자는 `.ts`를 사용한다.
@@ -20,9 +20,9 @@ function Listing({ hello }) {
 - 컴포넌트를 제외한 다른 파일들은 항상 카멜 표기법을 사용한다. (`customHooks.ts`)
 - 디렉토리 명과 컴포넌트의 이름을 일치시킨다.
 
-### ✔️ 디렉토리 구조
+#### ✔️ 디렉토리 구조
 
-#### 전체 디렉토리
+##### 전체 디렉토리
 ```
 src/
   api (fetch)
@@ -37,7 +37,7 @@ src/
   slices (createSlice for redux toolkit)
 ```
 
-#### components
+##### components
 ```
 src/
   components/
@@ -52,7 +52,7 @@ src/
 - 각 요소의 세부적인 스타일을 정의한다.
   - ex: 버튼크기, 버튼색상 등
 
-#### layout
+##### layout
 ```
 src/
   layout/
@@ -69,7 +69,7 @@ src/
 - 섹션 단위의 스타일을 정의한다.
   - ex: 헤더, 푸터, 글 작성 폼 등
 
-#### pages
+##### pages
 
 ```
 src/
