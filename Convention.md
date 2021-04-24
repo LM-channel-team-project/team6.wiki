@@ -31,10 +31,8 @@ src/
   layout (컴포넌트들을 감싸 페이지의 레이아웃을 정의하는 곳)
   pages (레이아웃을 가져와 최종적으로 뷰로 보여지는 곳)
   helpers (문자열 유팅, 배열 유틸 등)
-  hooks (비즈니스 로직을 위한 커스텀 훅들(dispatch to redux, get data))
+  hooks (비즈니스 로직을 위한 커스텀 훅들(get data))
   models (타입스크립트 인터페이스)
-  store (리덕스 store)
-  slices (createSlice for redux toolkit)
 ```
 
 ##### components
