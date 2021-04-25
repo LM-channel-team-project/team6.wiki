@@ -26,7 +26,7 @@ function approachToVars(texts, ...values) {
   console.log(texts, values); // [ 'blabla ', ' and ', ' blabla' ] [ 'first', 'second' ]
 }
 approachToVars`blabla ${var1} and ${var2} blabla`; // Template Literal를 이용하여 
-함수의 인자를 parsing(${} 부분 분리)하여 넘겨줌
+// 함수의 인자를 parsing(${} 부분 분리)하여 넘겨줌
 ```
   
 ```javascript
