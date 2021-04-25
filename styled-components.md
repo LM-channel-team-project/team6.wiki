@@ -1,4 +1,4 @@
-(작성자: 전애지)
+(작성자: [AEJIJEON](https://github.com/AEJIJEON))
 ## styled-components란?
   
 CSS-in-JS styling을 위한 라이브러리로, 현존하는 CSS in JS 관련 리액트 라이브러리 중 가장 인기 있는 라이브러리이다.(emotion, styled-jsx...)  
