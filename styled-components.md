@@ -76,7 +76,7 @@ const Circle = styled.div`
 `;
 
 function App() {
-  return;
+  return <Circle />;;
 }
 
 export default App;
@@ -120,9 +120,9 @@ const RedButton = styled(Button)`
 function App() {
   return (
     <>
-      <Button>Default Button
+      <Button>Default Button</Button>
 
-      <RedButton>Red Button
+      <RedButton>Red Button</RedButton>
     </>
   );
 }
@@ -156,7 +156,7 @@ const Circle = styled.div`
 `;
 
 function App() {
-  return;
+  return <Circle />;
 }
 export default App;
 ```
@@ -190,7 +190,7 @@ const Circle = styled.div`
 `;
   
 function App() {
-  return;
+  return <Circle />;;
 }
 export default App;
 ```
@@ -270,7 +270,7 @@ const FadeInButton = styled.button`
 `;
 
 function App() {
-  return;
+  return <FadeInButton />;;
 }
 export default App;
 ```
@@ -316,7 +316,7 @@ const FadeInButton = styled.button`
 `;
 
 function App() {
-  return;
+  return <FadeInButton />;
 }
 export default App;
 ```
