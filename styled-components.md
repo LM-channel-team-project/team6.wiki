@@ -86,7 +86,7 @@ export default App;
 위 코드에서처럼 javascript 파일에서 스타일을 입력함과 동시에 해당 스타일을 가진 컴포넌트를 만들 수 있고,
 styled.input, styled.button과 같이 html tag들을 가지고 스타일링할 수 있다.
 
-- 화면
+- 화면  
   ![원](https://user-images.githubusercontent.com/59640337/115982393-9026a180-a5d5-11eb-9963-57e4352d0ab0.png)
 
 
@@ -131,7 +131,7 @@ function App() {
 export default App;
 ```
 
-- 화면
+- 화면  
   ![버튼](https://user-images.githubusercontent.com/59640337/115982398-9583ec00-a5d5-11eb-919c-19f5f9ea52d7.png)
 
 2. css
@@ -342,7 +342,7 @@ const Block = styled.div`
 
 ## 마무리
 
-[styled-components 사용 예제 보러가기(codesandbox)](https://codesandbox.io/s/styled-components-practice-c6x4g?file=/src){:target="\_blank"}
+[styled-components 사용 예제 보러가기(codesandbox)](https://codesandbox.io/s/styled-components-practice-c6x4g?file=/src)  
 (코드에 주석 달아놨습니다. 천천히 읽어보면 styled-components에 대해 잘 이해할 수 있을 겁니다.)
 
 # references
