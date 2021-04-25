@@ -12,6 +12,6 @@
 - [Project](https://github.com/LM-channel-team-project/team_6/wiki/Project)
 
 ## 📚 Studies
-
+- [styled-components](https://github.com/LM-channel-team-project/team_6/wiki/styled-components)
 ## 🤔 Meeting
 - [Notion](https://www.notion.so/cad5e42040a44900b5bc3627875f2735)
