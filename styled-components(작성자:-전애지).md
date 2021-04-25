@@ -92,7 +92,7 @@ styled.input, styled.button과 같이 html tag들을 가지고 스타일링할 �
   
 styled-components 라이브러리에서 제공하는 여러 api들을 살펴보자.
   
-1. styled
+#### 1. styled  
    스타일을 입힐 tagname나 component를 인자로 전달(optional)하면 일반 css코드를 포함하는 Tagged Template literal을
    받아서 StyledComponent를 만들어주는 함수를 return 해 줌
   
@@ -132,7 +132,7 @@ export default App;
 - 화면  
   ![버튼](https://user-images.githubusercontent.com/59640337/115982398-9583ec00-a5d5-11eb-919c-19f5f9ea52d7.png)
   
-2. css
+#### 2. css  
    (case 1)styled 함수에서 구현한 css코드에서 ${}을 사용해서 props를 넘겨받아 스타일링하거나
    (case 2)css코드를 분리하여 분리한 코드를 styled함수 내부에 ${}을 사용해서 다시 포함시킬 경우에 css function를 불러와서 사용
   
@@ -194,7 +194,7 @@ function App() {
 export default App;
 ```
   
-3. ThemeProvider
+#### 3. ThemeProvider  
   
 styled-components에서 제공하는 테마를 위한 (helper) 컴포넌트이다. styled-components로 만드는 모든 컴포넌트에서 조회하여 사용할 수 있는 전역적인 값(theme)을 설정할 수 있다.
   
@@ -245,7 +245,7 @@ ${(props) => {
   
 ThemeProvider 내부는 하나의 리액트 엘리먼트로 감싸져 있어야 하기 때문에 내부에 AppBlock 과 Dialog components를 렌더링 시 <> 으로 감싸주어야 함
   
-4. keyframes
+#### 4. keyframes  
    애니메이션에 대한 keyframes를 만들기 위해 사용되는 method이다.  
    keyframes를 포함하고 있는 TaggedTemplateLiteral을 인자로 받아서 Keyframes model을 return해준다.
   
