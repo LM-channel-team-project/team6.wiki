@@ -16,3 +16,4 @@
 - [styled-components](https://github.com/LM-channel-team-project/team_6/wiki/styled-components)
 ## 🤔 Meeting
 - [Notion](https://www.notion.so/cad5e42040a44900b5bc3627875f2735)
+- [Backlog](https://docs.google.com/spreadsheets/d/1NW5s_0iyeTAQ1uO41hJlR2P3tsjAC2gv0xxdvjv--YM/edit#gid=0)
