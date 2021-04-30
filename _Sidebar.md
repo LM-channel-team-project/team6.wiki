@@ -1,5 +1,5 @@
 ## 📌 Project
-- [API](https://github.com/LM-channel-team-project/team6/wiki/API)
+- [API](https://www.notion.so/API-ad7069881ef74fabb5eb0b45b86c1e3c)
 - [UI/UX](https://www.figma.com/file/kWTftt92RmQaIPcZf5Kw56/LCTP-TEAM-6?node-id=0%3A1)
 
 ## 🤝 Rules
