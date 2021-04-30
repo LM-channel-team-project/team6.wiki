@@ -18,9 +18,15 @@ src/
 ##### components
 ```
 src/
-   components/
-         atoms/
-         molecules/
-         organisms/
-         templates/
+  components/
+        atoms/
+        molecules/
+        organisms/
+        templates/
+  pages/
 ```
+
+##### atoms
+- 가장 작은 단위의 컴포넌트
+- Label, Input, Button, Select, CheckBox와 같이 기능적, 의미론적으로 가장 작은 단위의 컴포넌트
+- 계속 재사용해야 하기 때문에 특정 기능을 수행하는 것이 아닌, 일반적으로 사용할 수 있게 함
