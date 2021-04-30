@@ -3,6 +3,7 @@
 ```
 src/
   apis (fetch)
+  commons (전역 스타일, 테마, 상수 등)
   assets (이미지, 아이콘 등 정적 자원)
   components (모든 컴포넌트)
   pages (템플릿 가져와 최종적으로 뷰로 보여지는 곳)
